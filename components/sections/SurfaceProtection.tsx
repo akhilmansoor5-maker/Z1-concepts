@@ -6,7 +6,7 @@ import { coatings, getWhatsAppHref } from "@/lib/site";
 
 export function SurfaceProtection() {
   return (
-    <section className="overflow-hidden border-t border-white/10 bg-z1-black">
+    <section className="overflow-hidden border-t border-black/10 bg-z1-black">
       <div className="grid lg:grid-cols-[0.9fr_1.1fr]">
         <div className="relative hidden min-h-[38svh] lg:block lg:min-h-[56svh]">
           <Image
@@ -25,7 +25,7 @@ export function SurfaceProtection() {
             <h2 className="z-display mt-3 max-w-xl lg:text-[clamp(1.9rem,4vw,2.75rem)] lg:leading-[0.95]">
               Film and coatings.
             </h2>
-            <p className="z-copy mt-4 max-w-lg text-white/65">
+            <p className="z-copy mt-4 max-w-lg text-black/65">
               Paint Protection Film is a clear layer over paint to help guard
               against everyday marks. Coatings sit on top of that range:
               ceramic, graphene, borophene and nanodiamond. The studio can advise
@@ -33,18 +33,18 @@ export function SurfaceProtection() {
             </p>
           </Reveal>
 
-          <div className="mt-8 divide-y divide-white/10 border-y border-white/10">
+          <div className="mt-8 divide-y divide-black/10 border-y border-black/10">
             {coatings.map((coating, index) => (
               <Reveal key={coating.name} delay={index * 0.04}>
                 <div className="grid gap-2 py-4 sm:grid-cols-[6.5rem_1fr] sm:items-baseline">
-                  <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-white/35">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-black/35">
                     0{index + 1}
                   </p>
                   <div>
                     <h3 className="font-display text-[1.35rem] leading-[0.95] font-semibold uppercase tracking-tight lg:text-xl">
                       {coating.name}
                     </h3>
-                    <p className="z-copy mt-1 text-white/55">
+                    <p className="z-copy mt-1 text-black/55">
                       {coating.copy}
                     </p>
                   </div>

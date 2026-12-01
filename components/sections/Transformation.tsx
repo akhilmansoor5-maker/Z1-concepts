@@ -17,14 +17,14 @@ const shots = [
 
 export function Transformation() {
   return (
-    <section id="difference" className="border-t border-white/10 bg-z1-charcoal py-8 sm:py-16">
+    <section id="difference" className="border-t border-black/10 bg-z1-charcoal py-8 sm:py-16">
       <Container>
         <Reveal>
           <p className="z-kicker text-z1-red">The studio</p>
           <h2 className="z-display mt-3 lg:text-[clamp(1.9rem,4vw,2.75rem)] lg:leading-[0.95]">
             Built for the work.
           </h2>
-          <p className="z-copy mt-4 max-w-lg text-white/60">
+          <p className="z-copy mt-4 max-w-lg text-black/60">
             The Manjeri studio: wash bays, signage and the street front on
             Pandikkad Road, photographed from Google Maps.
           </p>
@@ -33,7 +33,7 @@ export function Transformation() {
           {shots.map((shot) => (
             <figure
               key={shot.src}
-              className="relative h-56 w-[min(20rem,calc(100%-1.25rem))] shrink-0 snap-center overflow-hidden border border-white/15"
+              className="relative h-56 w-[min(20rem,calc(100%-1.25rem))] shrink-0 snap-center overflow-hidden border border-black/15"
             >
               <Image src={shot.src} alt={shot.alt} fill sizes="82vw" className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />

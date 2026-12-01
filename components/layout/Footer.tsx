@@ -1,7 +1,7 @@
 import Image from "@/components/ui/SiteImage";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
-import { getTelHref, navItems, site } from "@/lib/site";
+import { getTelHref, getWhatsAppHref, navItems, site } from "@/lib/site";
 
 export function Footer() {
   const tel = getTelHref();
@@ -72,7 +72,16 @@ export function Footer() {
                   <span className="inline-flex min-h-11 items-center">{site.phone}</span>
                 )}
               </li>
-              <li className="inline-flex min-h-11 items-center">WhatsApp: {site.whatsapp}</li>
+              <li>
+                <a
+                  href={getWhatsAppHref()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center text-white hover:text-z1-red"
+                >
+                  WhatsApp: {site.whatsapp}
+                </a>
+              </li>
               <li className="inline-flex min-h-11 items-center">Hours: {site.hours}</li>
             </ul>
           </div>
@@ -89,7 +98,7 @@ export function Footer() {
           <p className="mt-3 text-[11px] uppercase tracking-[0.16em] text-white/45">
             Detailing · Protection · Styling
             <br />
-            Google 4.6★ car wash in Manjeri
+            Car wash in Manjeri, Kizhakkethala
           </p>
           <p className="mt-2 max-w-[20rem] text-[12px] leading-snug text-white/70">
             {site.location.fullAddress}
@@ -108,7 +117,9 @@ export function Footer() {
             </nav>
             <div className="flex flex-col gap-1 text-[11px] leading-relaxed text-white/55">
               {tel ? <a href={tel}>{site.phone}</a> : <span>{site.phone}</span>}
-              <span>WhatsApp {site.whatsapp}</span>
+              <a href={getWhatsAppHref()} target="_blank" rel="noopener noreferrer">
+                WhatsApp {site.whatsapp}
+              </a>
               <span>{site.hours}</span>
             </div>
           </div>

@@ -1,17 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --z1-void: #000000;
-  --z1-black: #050505;
-  --z1-charcoal: #0b0b0b;
-  --z1-steel: #141414;
-  --z1-white: #f4f4f4;
-  --z1-off-white: #e7e7e7;
-  --z1-muted: #9a9a9a;
+  --z1-void: #ffffff;
+  --z1-black: #ffffff;
+  --z1-charcoal: #f4f4f4;
+  --z1-steel: #ececec;
+  --z1-white: #111111;
+  --z1-off-white: #1a1a1a;
+  --z1-muted: #5c5c5c;
+  --z1-ink: #111111;
+  --z1-paper: #ffffff;
   --z1-red: #e10600;
   --z1-red-bright: #ff2414;
-  --z1-border: rgba(255, 255, 255, 0.12);
-  --z1-glow: rgba(225, 6, 0, 0.28);
+  --z1-border: rgba(17, 17, 17, 0.12);
+  --z1-glow: rgba(225, 6, 0, 0.18);
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-right: env(safe-area-inset-right, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -29,6 +31,8 @@
   --color-z1-white: var(--z1-white);
   --color-z1-off-white: var(--z1-off-white);
   --color-z1-muted: var(--z1-muted);
+  --color-z1-ink: var(--z1-ink);
+  --color-z1-paper: var(--z1-paper);
   --color-z1-red: var(--z1-red);
   --color-z1-red-bright: var(--z1-red-bright);
   --color-z1-border: var(--z1-border);
@@ -39,7 +43,8 @@
 
 html {
   scroll-behavior: smooth;
-  background: var(--z1-void);
+  background: var(--z1-paper);
+  color-scheme: light;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -56,8 +61,8 @@ body {
 }
 
 body {
-  background: var(--z1-black);
-  color: var(--z1-white);
+  background: var(--z1-paper);
+  color: var(--z1-ink);
   font-family: var(--font-inter), system-ui, sans-serif;
   min-height: 100dvh;
   line-height: 1.5;

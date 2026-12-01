@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useId, useRef, useState } from "react";
 import Image from "@/components/ui/SiteImage";
 
 type BeforeAfterSliderProps = {
@@ -19,6 +19,7 @@ export function BeforeAfterSlider({
   const [position, setPosition] = useState(52);
   const frameRef = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
+  const inputId = useId();
 
   const updateFromClientX = useCallback((clientX: number) => {
     const frame = frameRef.current;
@@ -76,11 +77,11 @@ export function BeforeAfterSlider({
         After
       </span>
 
-      <label className="sr-only" htmlFor="before-after">
+      <label className="sr-only" htmlFor={inputId}>
         Compare before and after
       </label>
       <input
-        id="before-after"
+        id={inputId}
         type="range"
         min={0}
         max={100}

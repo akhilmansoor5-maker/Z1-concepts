@@ -21,17 +21,17 @@ const followShots = [
 
 export function Reviews() {
   return (
-    <section className="overflow-x-clip border-t border-white/10 bg-z1-black py-8 lg:py-16">
+    <section className="overflow-x-clip border-t border-black/10 bg-z1-black py-8 lg:py-16">
       <Container>
         <p className="z-kicker text-z1-red">
-          Google {site.rating.value}★
+          Google reviews
         </p>
         <h2 className="z-display mt-2 lg:text-[clamp(1.9rem,4vw,2.6rem)] lg:leading-[0.95]">
-          Best car wash in Manjeri.
+          Car wash in Manjeri.
         </h2>
-        <p className="z-copy mt-3 max-w-md text-white/60">
-          Google rated {site.rating.value} from {site.rating.count} public
-          reviews for car wash and detailing at Z1 Concepts.
+        <p className="z-copy mt-3 max-w-md text-black/60">
+          Public Google reviews for washing and related work at Z1 Concepts,
+          Kizhakkethala.
         </p>
       </Container>
 
@@ -41,8 +41,8 @@ export function Reviews() {
             key={review.quote}
             className="w-[min(20rem,calc(100%-2.75rem))] max-w-[20rem] shrink-0 snap-center border-l-2 border-z1-red bg-z1-charcoal px-4 py-5"
           >
-            <p className="z-copy text-white/85">“{review.quote}”</p>
-            <footer className="mt-4 font-mono text-[10px] uppercase tracking-[0.22em] text-white/40">
+            <p className="z-copy text-black/85">“{review.quote}”</p>
+            <footer className="mt-4 font-mono text-[10px] uppercase tracking-[0.22em] text-black/40">
               {review.source}
             </footer>
           </blockquote>
@@ -71,15 +71,15 @@ export function Reviews() {
       <Container className="hidden lg:block">
         <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-2">
           <Reveal>
-            <p className="max-w-md text-sm leading-relaxed text-white/55">
-              Public Google reviews for the best car wash in Manjeri. Rated{" "}
-              {site.rating.value} from {site.rating.count} reviews.
+            <p className="max-w-md text-sm leading-relaxed text-black/55">
+              Public Google reviews for the car wash in Manjeri. Read the
+              listing before you visit.
             </p>
             <div className="mt-6 grid gap-3">
               {reviews.map((review) => (
-                <blockquote key={review.quote} className="border border-white/10 px-4 py-4">
-                  <p className="text-sm leading-relaxed text-white/80">“{review.quote}”</p>
-                  <footer className="mt-3 font-mono text-[10px] uppercase tracking-[0.28em] text-white/35">
+                <blockquote key={review.quote} className="border border-black/10 px-4 py-4">
+                  <p className="text-sm leading-relaxed text-black/80">“{review.quote}”</p>
+                  <footer className="mt-3 font-mono text-[10px] uppercase tracking-[0.28em] text-black/35">
                     {review.source}
                   </footer>
                 </blockquote>
@@ -87,14 +87,14 @@ export function Reviews() {
             </div>
           </Reveal>
 
-          <Reveal delay={0.08} className="flex h-full flex-col border border-white/10 bg-z1-charcoal p-6">
+          <Reveal delay={0.08} className="flex h-full flex-col border border-black/10 bg-z1-charcoal p-6">
             <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-z1-red">
               Instagram
             </p>
             <h2 className="mt-3 font-display text-[clamp(1.7rem,4vw,2.6rem)] leading-[0.95] font-semibold uppercase tracking-tight">
               Follow the work
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-white/55">
+            <p className="mt-3 text-sm leading-relaxed text-black/55">
               Detailing, protection and styling as it happens at the studio.
             </p>
             <div className="mt-5 grid flex-1 grid-cols-3 gap-2">

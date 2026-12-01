@@ -12,7 +12,7 @@ export default function NotFound() {
         <h1 className="mt-4 font-display text-[clamp(3rem,8vw,6rem)] leading-[0.9] font-semibold uppercase tracking-tight">
           Page not found.
         </h1>
-        <p className="mt-6 max-w-md text-white/60">
+        <p className="mt-6 max-w-md text-black/60">
           That route does not exist. Return home or open the services list.
         </p>
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
@@ -23,7 +23,7 @@ export default function NotFound() {
         </div>
         <Link
           href="/contact"
-          className="mt-8 inline-block text-sm uppercase tracking-[0.18em] text-white/45 hover:text-white"
+          className="mt-8 inline-block text-sm uppercase tracking-[0.18em] text-black/45 hover:text-black"
         >
           Contact
         </Link>

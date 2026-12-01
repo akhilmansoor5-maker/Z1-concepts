@@ -22,7 +22,7 @@ export function PpfFeature() {
           <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-z1-red">
             Paint protection film
           </p>
-          <h2 className="mt-5 max-w-3xl font-display text-[clamp(2.8rem,8vw,6.2rem)] leading-[0.88] font-semibold uppercase tracking-tight">
+          <h2 className="mt-5 max-w-3xl font-display text-[clamp(2.8rem,8vw,6.2rem)] leading-[0.88] font-semibold uppercase tracking-tight text-white">
             Protection that stays invisible.
           </h2>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-white/70 sm:text-lg">

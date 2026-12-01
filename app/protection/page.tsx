@@ -5,9 +5,10 @@ import { SurfaceProtection } from "@/components/sections/SurfaceProtection";
 import { getWhatsAppHref } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PPF & Ceramic Coating in Manjeri",
+  title: "PPF & Coatings at the Manjeri Car Wash",
   description:
-    "PPF, ceramic, graphene, borophene and nanodiamond at Z1 Concepts, the Google rated 4.6 car wash and protection studio in Manjeri.",
+    "PPF, ceramic, graphene, borophene and nanodiamond at Z1 Concepts, the car wash and protection studio in Kizhakkethala, Manjeri.",
+  alternates: { canonical: "/protection" },
 };
 
 export default function ProtectionPage() {

@@ -11,7 +11,7 @@ import { categories } from "@/lib/site";
 export function CoreCategories() {
   return (
     <>
-      <section className="overflow-x-clip border-t border-white/10 bg-z1-black py-8 lg:hidden">
+      <section className="overflow-x-clip border-t border-black/10 bg-z1-black py-8 lg:hidden">
         <Container>
           <p className="z-kicker text-z1-red">The range</p>
           <h2 className="z-display mt-2">Swipe the work.</h2>
@@ -21,7 +21,7 @@ export function CoreCategories() {
             <Link
               key={category.id}
               href={category.href}
-              className="relative h-[min(22rem,52svh)] w-[min(19rem,calc(100%-2.75rem))] max-w-[19rem] shrink-0 snap-center overflow-hidden border border-white/15"
+              className="relative h-[min(22rem,52svh)] w-[min(19rem,calc(100%-2.75rem))] max-w-[19rem] shrink-0 snap-center overflow-hidden border border-black/15"
             >
               <Image
                 src={category.image}
@@ -44,11 +44,11 @@ export function CoreCategories() {
         </div>
       </section>
 
-      <div className="hidden border-t border-white/10 lg:block">
+      <div className="hidden border-t border-black/10 lg:block">
         {categories.map((category, index) => {
           const reverse = index % 2 === 1;
           return (
-            <section key={category.id} className="border-b border-white/10 bg-z1-black">
+            <section key={category.id} className="border-b border-black/10 bg-z1-black">
               <div
                 className={cn(
                   "grid lg:grid-cols-2",
@@ -68,14 +68,14 @@ export function CoreCategories() {
                 <Container className="flex flex-col justify-center py-16 lg:max-w-none">
                   <Reveal>
                     <p className="z-kicker text-z1-red">{category.index}</p>
-                    <h2 className="z-display mt-3 text-white lg:text-[clamp(2.2rem,6vw,4rem)]">
+                    <h2 className="z-display mt-3 text-black lg:text-[clamp(2.2rem,6vw,4rem)]">
                       {category.title}
                     </h2>
                     <ul className="mt-8 space-y-2">
                       {category.items.map((item) => (
                         <li
                           key={item}
-                          className="text-base uppercase tracking-[0.18em] text-white/65"
+                          className="text-base uppercase tracking-[0.18em] text-black/65"
                         >
                           {item}
                         </li>

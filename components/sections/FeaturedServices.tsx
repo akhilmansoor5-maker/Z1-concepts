@@ -18,7 +18,7 @@ export function FeaturedServices({
     : featuredServices;
 
   return (
-    <section className="border-t border-white/10 bg-z1-charcoal py-20 sm:py-28">
+    <section className="border-t border-black/10 bg-z1-charcoal py-20 sm:py-28">
       <Container>
         <Reveal>
           <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-z1-red">
@@ -29,7 +29,7 @@ export function FeaturedServices({
           </h2>
         </Reveal>
 
-        <div className="mt-14 divide-y divide-white/10 border-y border-white/10">
+        <div className="mt-14 divide-y divide-black/10 border-y border-black/10">
           {items.map((service, index) => (
             <article
               key={service.name}
@@ -45,13 +45,13 @@ export function FeaturedServices({
                 />
               </Reveal>
               <Reveal delay={0.06}>
-                <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-white/40">
+                <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-black/40">
                   0{index + 1}
                 </p>
                 <h3 className="mt-3 font-display text-3xl uppercase tracking-tight sm:text-4xl">
                   {service.name}
                 </h3>
-                <p className="mt-4 max-w-xl text-base leading-relaxed text-white/65">
+                <p className="mt-4 max-w-xl text-base leading-relaxed text-black/65">
                   {service.description}
                 </p>
               </Reveal>

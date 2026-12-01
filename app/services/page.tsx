@@ -5,9 +5,10 @@ import { ServiceCarousel } from "@/components/sections/ServiceCarousel";
 import { detailingServices, getWhatsAppHref } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Car Wash & Detailing in Manjeri",
+  title: "Car Washing Services in Manjeri",
   description:
-    "Best car wash in Manjeri at Z1 Concepts, Google rated 4.6. Car washing, detailing, polishing, interior cleaning, AC treatment, glass, underbody and silencer coating.",
+    "Car washing services in Manjeri at Z1 Concepts: wash, polish, interior cleaning and related studio work at Kizhakkethala. WhatsApp to enquire.",
+  alternates: { canonical: "/services" },
 };
 
 export default function ServicesPage() {
@@ -24,7 +25,7 @@ export default function ServicesPage() {
       <ServiceCarousel
         kicker="The range"
         heading="Detailing services."
-        copy="Swipe through the detailing list. Ask the studio which combination suits your vehicle."
+        copy="Car washing, interior cleaning, polish and related work. Start with a car wash in Manjeri, then add cabin care if needed."
         items={detailingServices}
       />
       <FinalCta

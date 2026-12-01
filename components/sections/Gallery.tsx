@@ -26,7 +26,7 @@ export function Gallery({
   const columns = items.length > 6 ? "lg:grid-cols-5" : "lg:grid-cols-3";
 
   return (
-    <section className="overflow-x-clip border-t border-white/10 bg-z1-black py-8 lg:py-16">
+    <section className="overflow-x-clip border-t border-black/10 bg-z1-black py-8 lg:py-16">
       <Container>
         <Reveal>
           <p className="z-kicker text-z1-red">{kicker}</p>
@@ -40,7 +40,7 @@ export function Gallery({
         {items.map((item) => (
           <figure
             key={`${item.src}-${item.label}`}
-            className="relative h-[17.5rem] w-[min(16.5rem,calc(100%-2.75rem))] max-w-[16.5rem] shrink-0 snap-center overflow-hidden border border-white/15"
+            className="relative h-[17.5rem] w-[min(16.5rem,calc(100%-2.75rem))] max-w-[16.5rem] shrink-0 snap-center overflow-hidden border border-black/15"
           >
             <Image
               src={item.src}
@@ -90,7 +90,7 @@ export function Gallery({
           </div>
         ) : null}
         {showCredit ? (
-          <p className="mt-4 text-xs tracking-wide text-white/35">
+          <p className="mt-4 text-xs tracking-wide text-black/35">
             Photographs from Z1 Concepts on Instagram and Google Maps.
           </p>
         ) : null}

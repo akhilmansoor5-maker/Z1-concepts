@@ -9,8 +9,8 @@ const variants = {
   primary:
     "border-transparent bg-z1-red text-white shadow-[0_0_24px_rgba(225,6,0,0.28)] hover:bg-z1-red-bright hover:shadow-[0_0_32px_rgba(225,6,0,0.4)] active:bg-z1-red-bright",
   outline:
-    "border-white/25 bg-transparent text-white hover:border-white hover:bg-white/5 active:bg-white/10",
-  ghost: "border-transparent bg-white/5 text-white hover:bg-white/10 active:bg-white/15",
+    "border-black/20 bg-transparent text-black hover:border-black hover:bg-black/5 active:bg-black/10",
+  ghost: "border-transparent bg-black/5 text-black hover:bg-black/10 active:bg-black/15",
   whatsapp: "border-transparent bg-[#25D366] text-z1-void hover:bg-[#2fe072] active:bg-[#2fe072]",
 } as const;
 

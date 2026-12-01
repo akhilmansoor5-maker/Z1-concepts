@@ -25,7 +25,7 @@ export function PageHero({
   return (
     <>
       <section className="z-hero-screen flex flex-col bg-z1-void px-[max(1rem,env(safe-area-inset-left))] py-3 pr-[max(1rem,env(safe-area-inset-right))] lg:hidden">
-        <div className="relative min-h-0 flex-1 overflow-hidden border border-white/15">
+        <div className="relative min-h-0 flex-1 overflow-hidden border border-black/15">
           <BackgroundMedia
             image={image}
             imageAlt={imageAlt}

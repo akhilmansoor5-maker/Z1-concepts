@@ -27,7 +27,7 @@ export function FinalCta({
   secondaryLabel = "Get Directions",
 }: FinalCtaProps) {
   return (
-    <section className="relative isolate overflow-hidden border-t border-white/10 bg-z1-charcoal lg:min-h-[38svh]">
+    <section className="relative isolate overflow-hidden border-t border-black/10 bg-black text-white lg:min-h-[38svh]">
       {image ? (
         <>
           <BackgroundMedia
@@ -62,7 +62,7 @@ export function FinalCta({
               external={secondaryHref.startsWith("http")}
               variant="outline"
               size="md"
-              className="w-full sm:w-auto"
+              className="w-full border-white/40 text-white hover:border-white hover:bg-white/10 active:bg-white/15 sm:w-auto"
             >
               {secondaryLabel}
             </Button>

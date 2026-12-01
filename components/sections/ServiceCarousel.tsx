@@ -46,7 +46,7 @@ export function ServiceCarousel({ kicker, heading, copy, items }: ServiceCarouse
   };
 
   return (
-    <section className="overflow-x-clip border-t border-white/10 bg-z1-black py-8 sm:py-16">
+    <section className="overflow-x-clip border-t border-black/10 bg-z1-black py-8 sm:py-16">
       <Container>
         <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <Reveal>
@@ -54,14 +54,14 @@ export function ServiceCarousel({ kicker, heading, copy, items }: ServiceCarouse
             <h2 className="z-display mt-2 max-w-xl lg:text-[clamp(1.9rem,6vw,2.75rem)] lg:leading-[0.95]">
               {heading}
             </h2>
-            <p className="z-copy mt-3 max-w-lg text-white/60">{copy}</p>
+            <p className="z-copy mt-3 max-w-lg text-black/60">{copy}</p>
           </Reveal>
           <div className="hidden gap-2 sm:flex">
             <button
               type="button"
               onClick={() => scrollByCard(-1)}
               aria-label="Previous services"
-              className="inline-flex min-h-12 min-w-12 items-center justify-center border border-white/20 text-white transition-colors hover:border-white hover:bg-white/5 active:bg-white/10"
+              className="inline-flex min-h-12 min-w-12 items-center justify-center border border-black/20 text-black transition-colors hover:border-black hover:bg-black/5 active:bg-black/10"
             >
               <Chevron direction="left" />
             </button>
@@ -69,7 +69,7 @@ export function ServiceCarousel({ kicker, heading, copy, items }: ServiceCarouse
               type="button"
               onClick={() => scrollByCard(1)}
               aria-label="Next services"
-              className="inline-flex min-h-12 min-w-12 items-center justify-center border border-white/20 text-white transition-colors hover:border-white hover:bg-white/5 active:bg-white/10"
+              className="inline-flex min-h-12 min-w-12 items-center justify-center border border-black/20 text-black transition-colors hover:border-black hover:bg-black/5 active:bg-black/10"
             >
               <Chevron direction="right" />
             </button>
@@ -84,7 +84,7 @@ export function ServiceCarousel({ kicker, heading, copy, items }: ServiceCarouse
             <article
               key={item.name}
               data-card
-              className="w-[min(18rem,calc(100%-1.25rem))] max-w-[18rem] shrink-0 snap-start overflow-hidden border border-white/15 bg-z1-charcoal sm:w-[calc((100%-0.75rem)/2)] sm:max-w-none lg:w-[calc((100%-1.5rem)/3)]"
+              className="w-[min(18rem,calc(100%-1.25rem))] max-w-[18rem] shrink-0 snap-start overflow-hidden border border-black/15 bg-z1-charcoal sm:w-[calc((100%-0.75rem)/2)] sm:max-w-none lg:w-[calc((100%-1.5rem)/3)]"
             >
               <div className="relative h-40 overflow-hidden sm:aspect-[16/10] sm:h-auto">
                 <Image
@@ -96,11 +96,11 @@ export function ServiceCarousel({ kicker, heading, copy, items }: ServiceCarouse
                 />
               </div>
               <div className="p-4 sm:p-5">
-                <p className="z-kicker text-white/35">0{itemIndex + 1}</p>
+                <p className="z-kicker text-black/35">0{itemIndex + 1}</p>
                 <h3 className="mt-2 font-display text-[1.35rem] leading-[0.95] font-semibold uppercase tracking-tight sm:text-xl">
                   {item.name}
                 </h3>
-                <p className="z-copy mt-2 text-white/55">{item.copy}</p>
+                <p className="z-copy mt-2 text-black/55">{item.copy}</p>
                 <div className="mt-4 sm:mt-5">
                   <Button
                     href={getWhatsAppHref(

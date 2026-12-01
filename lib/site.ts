@@ -1,10 +1,12 @@
+export const siteUrl = "https://akhilmansoor5-maker.github.io/Z1-concepts";
+
 export const site = {
-  name: "Z1 CONCEPTS",
+  name: "Z1 Concepts",
   shortName: "Z1",
-  tagline: "Best car wash in Manjeri. Google rated 4.6.",
+  tagline: "Car wash in Manjeri, Kizhakkethala.",
   description:
-    "Best car wash in Manjeri. Z1 Concepts is Google rated 4.6 from 10 reviews for car wash, detailing, PPF, ceramic coating and styling on Manjeri-Pandikkad Road.",
-  seoTitle: "Best Car Wash in Manjeri | Z1 Concepts | Google 4.6",
+    "Looking for a reliable car wash in Manjeri? Visit Z1 Concepts at Kizhakkethala for professional car cleaning services. Contact us today!",
+  seoTitle: "Z1 Concepts | Car Wash in Manjeri, Kerala",
   location: {
     city: "Manjeri",
     region: "Kerala",
@@ -29,9 +31,39 @@ export const site = {
     source: "Google",
   },
   enquiryMessage:
-    "Hello Z1 Concepts. I would like to enquire about detailing, protection or styling for my car.",
+    "Hello Z1 Concepts. I would like to enquire about a car wash in Manjeri.",
   mapsSearchUrl: "https://share.google/xmlpAHymKvfLHlAjC",
+  mapsEmbedUrl:
+    "https://maps.google.com/maps?q=Z1%20Concepts%2C%20Manjeri-Pandikkad%20Road%2C%20near%20Madheena%20Hotel%2C%20Kizhakkethala%2C%20Manjeri%2C%20Kerala%20676122&output=embed",
 } as const;
+
+export const faqs = [
+  {
+    question: "Where is Z1 Concepts in Manjeri?",
+    answer:
+      "The studio is on Manjeri-Pandikkad Road, near Madheena Hotel, Kizhakkethala, Manjeri, Kerala 676122. WhatsApp or open Google Maps for directions.",
+  },
+  {
+    question: "Do you offer a car wash in Manjeri?",
+    answer:
+      "Yes. Car washing is part of the public service list at Z1 Concepts, including foam wash in the studio bays. Ask the studio which wash suits the vehicle.",
+  },
+  {
+    question: "Is foam wash available?",
+    answer:
+      "Foam wash is used in the bays as part of car washing at the studio. Message Z1 on WhatsApp to check availability for your visit.",
+  },
+  {
+    question: "Do you clean car interiors?",
+    answer:
+      "Interior cleaning is listed among Z1 Concepts services, alongside exterior washing. WhatsApp the studio with the vehicle if you need cabin care.",
+  },
+  {
+    question: "How do I book a visit?",
+    answer:
+      "WhatsApp +91 85905 98812 or call +91 86064 64006. The listing shows the studio closes at 9 pm. Confirm the time when you message.",
+  },
+] as const;
 
 export const categories = [
   {
@@ -367,11 +399,17 @@ export function getTelHref() {
 
 export const localBusinessJsonLd = {
   "@context": "https://schema.org",
-  "@type": ["AutoDetailing", "LocalBusiness"],
+  "@type": "AutoWash",
+  "@id": `${siteUrl}/#business`,
   name: site.name,
   description: site.description,
-  url: "https://akhilmansoor5-maker.github.io/Z1-concepts/",
-  image: "https://akhilmansoor5-maker.github.io/Z1-concepts/brand/z1-logo.png",
+  url: `${siteUrl}/`,
+  image: [
+    `${siteUrl}/brand/z1-logo.png`,
+    `${siteUrl}/images/seo/z1-concepts-kizhakkethala.webp`,
+    `${siteUrl}/images/seo/z1-concepts-car-wash-manjeri.webp`,
+  ],
+  logo: `${siteUrl}/brand/z1-logo.png`,
   telephone: site.phone,
   address: {
     "@type": "PostalAddress",
@@ -383,34 +421,70 @@ export const localBusinessJsonLd = {
   },
   hasMap: site.mapsSearchUrl,
   sameAs: [site.instagram.url],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: site.rating.value,
-    reviewCount: site.rating.count,
-    bestRating: 5,
-    worstRating: 1,
-  },
-  review: reviews.map((item) => ({
-    "@type": "Review",
-    reviewBody: item.quote,
-    author: {
-      "@type": "Person",
-      name: item.source,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "Google",
-    },
-  })),
   knowsAbout: [
-    "Car wash",
-    "Car detailing",
-    "Paint protection film",
-    "Ceramic coating",
-    "Car wrapping",
+    "Car wash in Manjeri",
+    "Car washing services",
+    "Foam wash",
+    "Interior car cleaning",
+    "Exterior car cleaning",
   ],
-  areaServed: {
-    "@type": "City",
-    name: site.location.city,
-  },
+  areaServed: [
+    {
+      "@type": "City",
+      name: site.location.city,
+    },
+    {
+      "@type": "AdministrativeArea",
+      name: "Malappuram",
+    },
+  ],
 };
+
+export function breadcrumbJsonLd(items: readonly { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: `${siteUrl}${item.path === "/" ? "/" : item.path}`,
+    })),
+  };
+}
+
+export function serviceJsonLd(input: {
+  name: string;
+  description: string;
+  path: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: input.name,
+    description: input.description,
+    url: `${siteUrl}${input.path}`,
+    provider: {
+      "@id": `${siteUrl}/#business`,
+    },
+    areaServed: {
+      "@type": "City",
+      name: site.location.city,
+    },
+  };
+}
+
+export function faqJsonLd(items: readonly { question: string; answer: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+}

@@ -6,9 +6,10 @@ import { Process } from "@/components/sections/Process";
 import { Transformation } from "@/components/sections/Transformation";
 
 export const metadata: Metadata = {
-  title: "About the Manjeri Studio",
+  title: "About Z1 Concepts in Manjeri",
   description:
-    "Best car wash in Manjeri. Z1 Concepts is a Google rated 4.6 detailing, protection and styling studio on Manjeri-Pandikkad Road, Kizhakkethala.",
+    "Z1 Concepts is a car wash in Manjeri on Manjeri-Pandikkad Road, Kizhakkethala, near Madheena Hotel. Wash, protection and styling in one studio.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

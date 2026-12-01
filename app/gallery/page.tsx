@@ -4,9 +4,10 @@ import { Gallery } from "@/components/sections/Gallery";
 import { PageHero } from "@/components/sections/PageHero";
 
 export const metadata: Metadata = {
-  title: "Gallery",
+  title: "Car Wash Gallery in Manjeri",
   description:
-    "Studio photographs from Z1 Concepts, the Google rated 4.6 car wash in Manjeri. Instagram and Google Maps shots of the bays and vehicles.",
+    "Photographs from Z1 Concepts, a car wash in Manjeri: studio bays, foam wash and vehicles on Manjeri-Pandikkad Road, Kizhakkethala.",
+  alternates: { canonical: "/gallery" },
 };
 
 export default function GalleryPage() {

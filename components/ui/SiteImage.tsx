@@ -31,6 +31,7 @@ export default function SiteImage({
       height={fill ? undefined : height}
       className={cn(fill && "absolute inset-0 h-full w-full", className)}
       fetchPriority={priority ? "high" : undefined}
+      loading={priority ? "eager" : "lazy"}
       decoding="async"
     />
   );

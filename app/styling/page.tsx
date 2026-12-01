@@ -8,7 +8,8 @@ import { getWhatsAppHref, stylingServices } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Car Wrapping & Styling in Manjeri",
   description:
-    "Car wrapping, facelifting, body kits, sunfilm and painting at Z1 Concepts in Manjeri, Google rated 4.6 for car wash, detailing and styling.",
+    "Car wrapping, facelifting, body kits, sunfilm and painting at Z1 Concepts, the car wash and styling studio in Kizhakkethala, Manjeri.",
+  alternates: { canonical: "/styling" },
 };
 
 export default function StylingPage() {

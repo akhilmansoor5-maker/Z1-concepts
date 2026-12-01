@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Inter, Oswald } from "next/font/google";
+import { Analytics } from "@/components/seo/Analytics";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { site } from "@/lib/site";
+import { localBusinessJsonLd, site, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -25,8 +26,6 @@ const plex = IBM_Plex_Mono({
   display: "swap",
 });
 
-const siteUrl = "https://akhilmansoor5-maker.github.io/Z1-concepts";
-
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
@@ -36,17 +35,13 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   keywords: [
-    "best car wash in Manjeri",
-    "best car wash Manjeri",
-    "car wash Manjeri",
     "car wash in Manjeri",
-    "Google rated 4.6",
+    "car washing services in Manjeri",
+    "car cleaning in Manjeri",
+    "foam wash in Manjeri",
+    "professional car wash Manjeri",
     "Z1 Concepts",
-    "automotive detailing Manjeri",
-    "car detailing Manjeri",
-    "PPF Manjeri",
-    "ceramic coating Manjeri",
-    "car wrapping Manjeri",
+    "Kizhakkethala",
   ],
   openGraph: {
     title: site.seoTitle,
@@ -54,6 +49,12 @@ export const metadata: Metadata = {
     locale: "en_IN",
     type: "website",
     siteName: site.name,
+    images: [
+      {
+        url: "/images/seo/z1-concepts-kizhakkethala.webp",
+        alt: "Z1 Concepts car wash in Kizhakkethala, Manjeri",
+      },
+    ],
   },
   robots: {
     index: true,
@@ -70,7 +71,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#000000",
+  themeColor: "#ffffff",
 };
 
 export default function RootLayout({
@@ -81,10 +82,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${inter.variable} ${oswald.variable} ${plex.variable} h-full antialiased`}
     >
-      <body className="min-h-dvh overflow-x-clip bg-z1-black font-sans text-z1-white">
-        <JsonLd />
+      <body className="min-h-dvh overflow-x-clip bg-white font-sans text-black">
+        <Analytics />
+        <JsonLd data={localBusinessJsonLd} />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-[max(1rem,env(safe-area-inset-top))] focus:left-4 focus:z-[100] focus:bg-z1-red focus:px-4 focus:py-2 focus:text-white"

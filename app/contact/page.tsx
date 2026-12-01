@@ -6,9 +6,10 @@ import { Reviews } from "@/components/sections/Reviews";
 import { getTelHref, getWhatsAppHref } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Visit the Studio in Manjeri",
+  title: "Contact Z1 Concepts in Manjeri",
   description:
-    "Best car wash in Manjeri. Visit Z1 Concepts on Manjeri-Pandikkad Road, near Madheena Hotel, Kizhakkethala. Google rated 4.6. Call +91 86064 64006 or WhatsApp +91 85905 98812.",
+    "Visit the car wash in Manjeri: Z1 Concepts, Manjeri-Pandikkad Road, near Madheena Hotel, Kizhakkethala. Call +91 86064 64006 or WhatsApp +91 85905 98812.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
